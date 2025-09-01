@@ -1,4 +1,4 @@
-package com.sutherland.demo.final_coding_test;
+package com.sutherland.demo.final_codingTest.model;
 
 public class Product {
     private int productId;

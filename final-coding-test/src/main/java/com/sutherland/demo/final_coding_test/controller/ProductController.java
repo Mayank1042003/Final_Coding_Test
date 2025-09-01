@@ -4,7 +4,7 @@ package com.sutherland.demo.final_coding_test.controller;
 
 import org.springframework.web.bind.annotation.*;
 
-import com.sutherland.demo.final_coding_test.Product;
+import com.sutherland.demo.final_codingTest.model.Product;
 
 import java.util.Arrays;
 import java.util.List;
